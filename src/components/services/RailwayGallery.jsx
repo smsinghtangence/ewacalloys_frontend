@@ -20,7 +20,7 @@ export default function RailwayGallery({ images, alt }) {
       activeDotClassName="tk-dot tk-dot--grey is-active"
       renderItem={(image, index) => (
         <div className="rw-gallery-card">
-          <img src={image} alt={`${alt} ${index + 1}`} />
+          <img loading="lazy" decoding="async" src={image} alt={`${alt} ${index + 1}`} />
         </div>
       )}
     />

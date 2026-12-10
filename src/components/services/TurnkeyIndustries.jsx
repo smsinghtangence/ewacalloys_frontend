@@ -31,7 +31,7 @@ export default function TurnkeyIndustries({ industries }) {
         activeDotClassName="tk-dot is-active"
         renderItem={(industry) => (
           <div className="tk-ind-card">
-            <img src={industry.image} alt="" />
+            <img loading="lazy" decoding="async" src={industry.image} alt="" />
             <h3>{industry.name}</h3>
           </div>
         )}

@@ -31,6 +31,7 @@ export default async function BlogsPage() {
   return (
     <>
       <InnerBanner
+        path="/blogs"
         src="/assets/images/blogs/blogs-banner.webp"
         mobileSrc="/assets/images/blogs/blogs-banner-mobile.webp"
         alt="Blogs"

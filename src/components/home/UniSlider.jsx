@@ -16,12 +16,12 @@ export default function UniSlider({
     <section className={`uni-slider-section ${sectionClassName}`}>
       <div className="uni-men-bg">
         {decoration === "gif" ? (
-          <img src="/assets/images/Welding_Animation.gif" alt="img" />
+          <img loading="lazy" decoding="async" src="/assets/images/Welding_Animation.gif" alt="img" />
         ) : (
           <>
-            <img src="/assets/images/about-gear1.svg" alt="img" className="gear1" />
-            <img src="/assets/images/about-gear2.svg" alt="img" className="gear2" />
-            <img src="/assets/images/about-gear2.svg" alt="img" className="gear3" />
+            <img loading="lazy" decoding="async" src="/assets/images/about-gear1.svg" alt="img" className="gear1" />
+            <img loading="lazy" decoding="async" src="/assets/images/about-gear2.svg" alt="img" className="gear2" />
+            <img loading="lazy" decoding="async" src="/assets/images/about-gear2.svg" alt="img" className="gear3" />
           </>
         )}
       </div>

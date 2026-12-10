@@ -30,7 +30,7 @@ export default function WorkshopLocations({ locations, mapSrc }) {
       </ul>
 
       <div className="tk-map">
-        <img src={mapSrc} alt="Map of India showing EWAC workshop locations" />
+        <img loading="lazy" decoding="async" src={mapSrc} alt="Map of India showing EWAC workshop locations" />
 
         {locations.map((location, index) => (
           <button

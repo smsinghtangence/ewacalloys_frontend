@@ -28,6 +28,7 @@ export default async function InsightsPage() {
   return (
     <>
       <InnerBanner
+        path="/insights"
         src="/assets/images/blogs/insights-banner.webp"
         mobileSrc="/assets/images/blogs/insights-banner-mobile.webp"
         alt="Insights"

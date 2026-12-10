@@ -25,11 +25,11 @@ function ApplicationBody({ app }) {
       {hasPair && (
         <div className="ind-acc-compare">
           <figure>
-            <img src={before} alt={`${app.title} - before`} />
+            <img loading="lazy" decoding="async" src={before} alt={`${app.title} - before`} />
             <figcaption>Before</figcaption>
           </figure>
           <figure>
-            <img src={after} alt={`${app.title} - after`} />
+            <img loading="lazy" decoding="async" src={after} alt={`${app.title} - after`} />
             <figcaption>After</figcaption>
           </figure>
         </div>
@@ -38,7 +38,7 @@ function ApplicationBody({ app }) {
       {!hasPair && app.images.length > 0 && (
         <div className="ind-acc-gallery">
           {app.images.map((src) => (
-            <img key={src} src={src} alt={app.title} />
+            <img loading="lazy" decoding="async" key={src} src={src} alt={app.title} />
           ))}
         </div>
       )}

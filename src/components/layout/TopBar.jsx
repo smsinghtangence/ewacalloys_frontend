@@ -12,7 +12,8 @@ export default function TopBar({
         <div className="top-header">
           <span>{label}</span>
           <p data-message={message}>{message}</p>
-          <SmartLink href={ctaHref}>{ctaLabel}</SmartLink>
+          {/* A button without a real link (empty or "#" in Strapi) is hidden rather than shown dead. */}
+          {ctaLabel && ctaHref && ctaHref.trim() !== "#" && <SmartLink href={ctaHref}>{ctaLabel}</SmartLink>}
         </div>
       </div>
     </div>

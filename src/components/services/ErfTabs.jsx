@@ -28,7 +28,7 @@ export default function ErfTabs({ tabs }) {
 
       <div className="erf-tab-pane" role="tabpanel" id={`erf-${tab.id}`} aria-labelledby={`erf-${tab.id}-tab`} key={tab.id}>
         <div className="erf-tab-img">
-          <img src={tab.image} alt={tab.label} />
+          <img loading="lazy" decoding="async" src={tab.image} alt={tab.label} />
         </div>
         <div className="tk-panel tk-panel--blue erf-tab-panel">
           <h3>{tab.label}</h3>

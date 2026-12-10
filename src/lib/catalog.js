@@ -132,12 +132,15 @@ async function loadProducts() {
     if (pageData.length === 0) break;
   } while (page <= pageCount);
 
-  // Products with their own page layout (e.g. the EWAC Care Kit) are not in Strapi; list them first.
-  const fromStrapi = data.map((product) => {
-    if (!product.Name || !product.slug || !product.mainCategory?.slug) {
-      throw new Error(`Product API returned a product with incomplete catalog data: ${product.documentId || product.id || "unknown"}`);
-    }
+  // A product without a category has no /products/<category>/<slug> URL yet (it was added in Strapi before an
+  // editor picked its category): leave it out instead of failing the whole list.
+  const skipped = data.filter((product) => !product.Name || !product.slug || !product.mainCategory?.slug);
+  if (skipped.length) {
+    console.warn(`getProducts: skipped ${skipped.length} product(s) without a category: ${skipped.map((p) => p.Name || p.slug || p.documentId).join(", ")}`);
+  }
 
+  // Products with their own page layout (e.g. the EWAC Care Kit) are not in Strapi; list them first.
+  const fromStrapi = data.filter((product) => !skipped.includes(product)).map((product) => {
     return {
       id: product.documentId ?? product.id ?? product.slug,
       name: product.Name,
@@ -149,8 +152,9 @@ async function loadProducts() {
       type: product.ProductType || "",
       process: product.Process || "",
       brand: product.Brand || "",
-      description: product.Application || "",
-      // Most products have only an application photo; use it on the tile when there is no product photo.
+      // Card text: the typical application, or the subtitle for the few products that have none.
+      description: product.Application || product.Subtitle || "",
+      // Product photo, else the application photo, else the placeholder.
       image: resolveImage(product.Image || product.ApplicationImage, product.Name, PRODUCT_PLACEHOLDER).url,
       bestSeller: Boolean(product.BestSeller),
     };

@@ -16,6 +16,7 @@ export default function NewsPage() {
   return (
     <>
       <InnerBanner
+        path="/news"
         src="/assets/images/blogs/news-banner.webp"
         mobileSrc="/assets/images/blogs/news-banner-mobile.webp"
         alt="News"

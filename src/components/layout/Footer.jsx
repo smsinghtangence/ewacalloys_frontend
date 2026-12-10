@@ -154,7 +154,7 @@ export default function Footer({ columns }) {
           </div>
           <div className="col-12 col-md-6 text-md-end">
             <Link href="/">
-              <img src="/assets/images/footer-logo.svg" alt="EWAC Logo" className="footer-logo" />
+              <img loading="lazy" decoding="async" src="/assets/images/footer-logo.svg" alt="EWAC Logo" className="footer-logo" />
             </Link>
           </div>
         </div>
@@ -170,7 +170,7 @@ export default function Footer({ columns }) {
                 >
                   {column.heading}{" "}
                   <span className="footer-accordion-arrow">
-                    <img src="/assets/images/expand-arrow.webp" alt="" />
+                    <img loading="lazy" decoding="async" src="/assets/images/expand-arrow.webp" alt="" />
                   </span>
                 </h6>
                 <ul className="footer-list">

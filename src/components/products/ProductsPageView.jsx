@@ -8,6 +8,7 @@ export default function ProductsPageView({ category, products }) {
   return (
     <>
       <InnerBanner
+        path={category ? `/products/${category.slug}` : "/products"}
         src="/assets/images/products-page/products-banner.webp"
         mobileSrc="/assets/images/products-page/products-banner-mobile.webp"
         alt={category?.name ?? "Products"}

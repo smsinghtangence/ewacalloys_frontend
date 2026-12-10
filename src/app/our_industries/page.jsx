@@ -62,6 +62,7 @@ export default async function IndustriesPage() {
   return (
     <>
       <InnerBanner
+        path="/our_industries"
         src="/assets/images/industries/industries-banner.webp"
         mobileSrc="/assets/images/industries/industries-banner-mobile.webp"
         alt="Industries"

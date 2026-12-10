@@ -133,12 +133,13 @@ export default function Nav({
           <SimpleDropdown item={item} key={item.label} itemProps={dropdownProps(item.label)} />
         ) : item.type === "dropdown" ? (
           <div key={item.label} {...dropdownProps(item.label)}>
-            <a href="#">
+            {/* Opens the menu on hover / focus; it is not a link, so it is a button (keyboard and screen readers). */}
+            <button type="button" className="nav-toggle" aria-haspopup="true">
               {item.label}{" "}
               <span className="nav-arrow">
                 <img src="/assets/images/expand-arrow.webp" alt="" />
               </span>
-            </a>
+            </button>
             {/* Product categories always come from the Excel-synced catalog. */}
             <MegaDropdown copy={item} cards={cardsForItem(item)} />
           </div>

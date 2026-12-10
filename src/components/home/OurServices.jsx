@@ -60,7 +60,7 @@ export default function OurServices({ services }) {
               <a href={service.href} className="svc-card-link">
                 <div className="svc-card">
                   <div className="svc-img-wrap">
-                    <img src={service.image.url} alt={service.name} />
+                    <img loading="lazy" decoding="async" src={service.image.url} alt={service.name} />
                   </div>
                   <h3 className="svc-name">{service.name}</h3>
                   <p className="svc-desc">{service.description}</p>

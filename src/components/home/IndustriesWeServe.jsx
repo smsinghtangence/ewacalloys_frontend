@@ -50,7 +50,7 @@ export default function IndustriesWeServe({ industries }) {
             renderItem={(industry) => (
               <div className="ind-slide">
                 <Link className="ind-card" href={industry.href} aria-label={`Explore ${industry.name}`}>
-                  <img src={industry.image.url} alt={industry.name} />
+                  <img loading="lazy" decoding="async" src={industry.image.url} alt={industry.name} />
                   <div className="ind-label">{industry.name}</div>
                 </Link>
               </div>

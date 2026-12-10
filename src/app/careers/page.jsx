@@ -37,6 +37,7 @@ export default function CareersPage() {
   return (
     <main className="careers-page">
       <InnerBanner
+        path="/careers"
         src="/assets/images/life/life-banner.webp"
         mobileSrc="/assets/images/life/life-banner-mobile.webp"
         alt="EWAC colleagues at work"

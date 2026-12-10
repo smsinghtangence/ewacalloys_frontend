@@ -21,7 +21,7 @@ function StatItem({ icon, target, format, label }) {
   const { ref, display } = useCountUp(target, { format });
   return (
     <div className="stat-item">
-      <img src={icon} alt="" />
+      <img loading="lazy" decoding="async" src={icon} alt="" />
       <div className="stat-number">
         <span className="count" ref={ref}>
           {display}
@@ -84,12 +84,12 @@ export default function AboutStats() {
   return (
     <section className="about-section" id="about-stats">
       <div className="about-gear-bg">
-        <img src="/assets/images/about-gear1.svg" alt="img" className="gear1" />
-        <img src="/assets/images/about-gear2.svg" alt="img" className="gear2" />
-        <img src="/assets/images/about-gear2.svg" alt="img" className="gear3" />
+        <img loading="lazy" decoding="async" src="/assets/images/about-gear1.svg" alt="img" className="gear1" />
+        <img loading="lazy" decoding="async" src="/assets/images/about-gear2.svg" alt="img" className="gear2" />
+        <img loading="lazy" decoding="async" src="/assets/images/about-gear2.svg" alt="img" className="gear3" />
       </div>
       <div className="about-men-bg">
-        <img src="/assets/images/Welding_Animation.gif" alt="img" />
+        <img loading="lazy" decoding="async" src="/assets/images/Welding_Animation.gif" alt="img" />
       </div>
 
       <div className="container">

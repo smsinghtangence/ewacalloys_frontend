@@ -105,6 +105,7 @@ export default function RdCentrePage() {
   return (
     <>
       <InnerBanner
+        path="/about-us/ewac-rd-centre"
         src="/assets/images/about/about-banner.webp"
         mobileSrc="/assets/images/about/about-banner-mobile.webp"
         alt="About Us"
@@ -122,7 +123,7 @@ export default function RdCentrePage() {
         <section className="exports-intro">
           <div className="exports-intro-row">
             <div className="exports-intro-img" data-aos="fade-right">
-              <img src={`${IMG}/activities.webp`} alt="Researcher at work in the EWAC R&D Centre" />
+              <img loading="lazy" decoding="async" src={`${IMG}/activities.webp`} alt="Researcher at work in the EWAC R&D Centre" />
             </div>
             <div className="exports-intro-text" data-aos="fade-left">
               <h1 className="rd-title">EWAC R&amp;D Centre</h1>
@@ -176,7 +177,7 @@ export default function RdCentrePage() {
           <ul className="rd-goal-grid">
             {GOALS.map((goal, i) => (
               <li className="rd-goal" key={goal.label} data-aos="fade-up" data-aos-delay={(i % 3) * 100}>
-                <img src={goal.icon} alt="" />
+                <img loading="lazy" decoding="async" src={goal.icon} alt="" />
                 <span>{goal.label}</span>
               </li>
             ))}

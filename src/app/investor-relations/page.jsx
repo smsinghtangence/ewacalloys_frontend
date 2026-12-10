@@ -103,6 +103,7 @@ export default function InvestorRelationsPage() {
   return (
     <>
       <InnerBanner
+        path="/investor-relations"
         src="/assets/images/investor-relations/ir-banner.webp"
         mobileSrc="/assets/images/investor-relations/ir-banner-mobile.webp"
         alt="Investor Relations"

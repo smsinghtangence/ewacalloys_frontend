@@ -25,6 +25,7 @@ export default async function ContactUsPage() {
   return (
     <>
       <InnerBanner
+        path="/contact-us"
         src={page.banner}
         mobileSrc={page.mobileBanner}
         alt={page.bannerAlt}
@@ -53,7 +54,7 @@ export default async function ContactUsPage() {
 
             <div className="col-lg-7">
               <div className="contact-map-card">
-                <img src={page.map} alt={page.mapAlt} />
+                <img loading="lazy" decoding="async" src={page.map} alt={page.mapAlt} />
               </div>
 
               <OfficeInfoCard title={page.officesTitle} offices={page.offices} />
@@ -62,7 +63,7 @@ export default async function ContactUsPage() {
         </div>
 
         <div className="blog-decor-welder" aria-hidden="true">
-          <img src="/assets/images/blogs/blog-decor-welder.svg" alt="" />
+          <img loading="lazy" decoding="async" src="/assets/images/blogs/blog-decor-welder.svg" alt="" />
         </div>
       </section>
 

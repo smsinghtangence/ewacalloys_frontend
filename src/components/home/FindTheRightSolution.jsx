@@ -21,13 +21,13 @@ export default function FindTheRightSolution({
   return (
     <section className="solution-section">
       <div className="solution-gears" aria-hidden="true">
-        <img src="/assets/images/about-gear1.svg" className="gear1" alt="img" />
-        <img src="/assets/images/about-gear2.svg" className="gear2" alt="img" />
-        <img src="/assets/images/about-gear2.svg" className="gear3" alt="img" />
+        <img loading="lazy" decoding="async" src="/assets/images/about-gear1.svg" className="gear1" alt="img" />
+        <img loading="lazy" decoding="async" src="/assets/images/about-gear2.svg" className="gear2" alt="img" />
+        <img loading="lazy" decoding="async" src="/assets/images/about-gear2.svg" className="gear3" alt="img" />
       </div>
 
       <div className="about-men-bg">
-        <img src="/assets/images/Welding_Animation.gif" alt="img" />
+        <img loading="lazy" decoding="async" src="/assets/images/Welding_Animation.gif" alt="img" />
       </div>
 
       <div className="container">
@@ -108,7 +108,7 @@ export default function FindTheRightSolution({
                     <Link href={`${categoryHref}/${product.slug}`} className="sol-prod-card-link">
                       <div className="sol-prod-item">
                         <div className="sol-prod-img">
-                          {product.image.url && <img src={product.image.url} alt={product.name} />}
+                          {product.image.url && <img loading="lazy" decoding="async" src={product.image.url} alt={product.name} />}
                         </div>
                         <h4 className="sol-prod-name">{product.name}</h4>
                       </div>

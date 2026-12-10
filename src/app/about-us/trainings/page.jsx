@@ -57,6 +57,7 @@ export default function TrainingsPage() {
   return (
     <>
       <InnerBanner
+        path="/about-us/trainings"
         src="/assets/images/about/about-banner.webp"
         mobileSrc="/assets/images/about/about-banner-mobile.webp"
         alt="About Us"
@@ -74,7 +75,7 @@ export default function TrainingsPage() {
         <section className="exports-intro">
           <div className="exports-intro-row">
             <div className="exports-intro-img" data-aos="fade-right">
-              <img src={`${IMG}/intro.webp`} alt="Welding training session at the EWAC Institute" />
+              <img loading="lazy" decoding="async" src={`${IMG}/intro.webp`} alt="Welding training session at the EWAC Institute" />
             </div>
             <div className="exports-intro-text" data-aos="fade-left">
               <h1 className="rd-title">Training</h1>

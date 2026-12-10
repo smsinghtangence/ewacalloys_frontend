@@ -10,7 +10,7 @@ export default function CareKitDetail({ kit }) {
   return (
     <>
       <section className="ck-banner">
-        <img src={kit.banner} alt="" fetchPriority="high" />
+        <img loading="lazy" decoding="async" src={kit.banner} alt="" fetchPriority="high" />
         <div className="container ck-banner-inner">
           <p className="ck-banner-label">{kit.name}</p>
         </div>
@@ -36,7 +36,7 @@ export default function CareKitDetail({ kit }) {
             </div>
             <div className="ck-intro-media">
               <div className="ck-intro-card">
-                <img src={kit.heroImage.src} alt={kit.heroImage.alt} />
+                <img loading="lazy" decoding="async" src={kit.heroImage.src} alt={kit.heroImage.alt} />
               </div>
             </div>
           </div>

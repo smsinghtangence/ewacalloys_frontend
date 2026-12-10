@@ -22,6 +22,7 @@ export default function ExportsPage() {
   return (
     <>
       <InnerBanner
+        path="/about-us/export"
         src="/assets/images/exports/export-banner.webp"
         mobileSrc="/assets/images/exports/export-banner.webp"
         alt="Exports"
@@ -40,7 +41,7 @@ export default function ExportsPage() {
         <section className="exports-intro">
           <div className="exports-intro-row">
             <div className="exports-intro-img" data-aos="fade-right">
-              <img src="/assets/images/exports/exportimg.jpg" alt="Container ship carrying EWAC exports" />
+              <img loading="lazy" decoding="async" src="/assets/images/exports/exportimg.jpg" alt="Container ship carrying EWAC exports" />
             </div>
             <div className="exports-intro-text" data-aos="fade-left">
               <h2>Exports</h2>

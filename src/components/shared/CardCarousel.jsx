@@ -32,7 +32,10 @@ function CardCarouselInner(
   const [scrollSnaps, setScrollSnaps] = useState([]);
   const pausedRef = useRef(false);
   const onSelectRef = useRef(onSelect);
-  onSelectRef.current = onSelect;
+  // keep the latest callback without reading or writing a ref during render
+  useEffect(() => {
+    onSelectRef.current = onSelect;
+  }, [onSelect]);
 
   useImperativeHandle(ref, () => ({
     scrollPrev: () => emblaApi?.scrollPrev(),
@@ -46,17 +49,24 @@ function CardCarouselInner(
     onSelectRef.current?.(index, emblaApi.scrollSnapList().length);
   }, [emblaApi]);
 
-  useEffect(() => {
+  // Embla tells us its slides and position through events; the state follows them.
+  const onEmblaInit = useCallback(() => {
     if (!emblaApi) return;
     setScrollSnaps(emblaApi.scrollSnapList());
     onEmblaSelect();
-    emblaApi.on("select", onEmblaSelect);
-    emblaApi.on("reInit", onEmblaSelect);
-    return () => {
-      emblaApi.off("select", onEmblaSelect);
-      emblaApi.off("reInit", onEmblaSelect);
-    };
   }, [emblaApi, onEmblaSelect]);
+
+  useEffect(() => {
+    if (!emblaApi) return;
+    const frame = requestAnimationFrame(onEmblaInit);
+    emblaApi.on("select", onEmblaSelect);
+    emblaApi.on("reInit", onEmblaInit);
+    return () => {
+      cancelAnimationFrame(frame);
+      emblaApi.off("select", onEmblaSelect);
+      emblaApi.off("reInit", onEmblaInit);
+    };
+  }, [emblaApi, onEmblaSelect, onEmblaInit]);
 
   useEffect(() => {
     if (!emblaApi || !autoplayMs) return;

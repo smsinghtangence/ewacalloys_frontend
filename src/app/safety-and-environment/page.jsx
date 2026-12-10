@@ -47,6 +47,7 @@ export default function SafetyAndEnvironmentPage() {
   return (
     <>
       <InnerBanner
+        path="/safety-and-environment"
         src="/assets/images/safety-banner.webp"
         mobileSrc="/assets/images/safety-banner-mobile.webp"
         alt="Safety and Environment"

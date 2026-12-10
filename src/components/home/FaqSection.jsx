@@ -103,16 +103,16 @@ export default function FaqSection() {
   return (
     <section className="faq-section">
       <div className="faq-gears-left" aria-hidden="true">
-        <img src="/assets/images/about-gear1.svg" className="gear1" alt="img" />
-        <img src="/assets/images/about-gear2.svg" className="gear2" alt="img" />
-        <img src="/assets/images/about-gear2.svg" className="gear3" alt="img" />
+        <img loading="lazy" decoding="async" src="/assets/images/about-gear1.svg" className="gear1" alt="img" />
+        <img loading="lazy" decoding="async" src="/assets/images/about-gear2.svg" className="gear2" alt="img" />
+        <img loading="lazy" decoding="async" src="/assets/images/about-gear2.svg" className="gear3" alt="img" />
       </div>
 
       <div className="faq-deco-right" aria-hidden="true">
-        <img src="/assets/images/gear4.svg" alt="" className="faq-person" />
+        <img loading="lazy" decoding="async" src="/assets/images/gear4.svg" alt="" className="faq-person" />
       </div>
       <div className="faq-men">
-        <img src="/assets/images/Welding_Animation.gif" alt="" />
+        <img loading="lazy" decoding="async" src="/assets/images/Welding_Animation.gif" alt="" />
       </div>
 
       <div className="container">

@@ -28,6 +28,7 @@ export default function FacilitiesPage() {
   return (
     <>
       <InnerBanner
+        path="/about-us/facilities"
         src="/assets/images/facilities/facilities-banner.webp"
         mobileSrc="/assets/images/facilities/facilities-banner-mobile.webp"
         alt="Facilities"
@@ -64,7 +65,7 @@ export default function FacilitiesPage() {
                 <ul className="fac-iso-list">
                   {ISO_CERTS.map((cert) => (
                     <li key={cert.label}>
-                      <img className="fac-iso-badge" src={cert.image} alt={`${cert.label} certified company`} />
+                      <img loading="lazy" decoding="async" className="fac-iso-badge" src={cert.image} alt={`${cert.label} certified company`} />
                       <span>
                         {cert.label}
                         <br />
@@ -85,7 +86,7 @@ export default function FacilitiesPage() {
         <div className="container">
           <div className="fac-erf-stage">
             <div className="fac-erf-img" data-aos="fade-left">
-              <img src="/assets/images/facilities/reclamation-facility.png" alt="Reclamation Facility - Pune" />
+              <img loading="lazy" decoding="async" src="/assets/images/facilities/reclamation-facility.png" alt="Reclamation Facility - Pune" />
             </div>
             <div className="fac-erf-content" data-aos="fade-right">
               <h2 className="fac-heading">

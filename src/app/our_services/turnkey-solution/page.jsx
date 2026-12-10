@@ -61,6 +61,7 @@ export default function TurnkeySolutionPage() {
   return (
     <>
       <InnerBanner
+        path="/our_services/turnkey-solution"
         src={`${IMG}/services-banner.webp`}
         mobileSrc={`${IMG}/services-banner-mobile.webp`}
         alt="Services"
@@ -78,7 +79,7 @@ export default function TurnkeySolutionPage() {
         <div className="container">
           <div className="tk-intro-stage">
             <div className="tk-intro-img" data-aos="fade-right">
-              <img src={`${IMG}/intro.webp`} alt="EWAC engineers reviewing a repair job on the shop floor" />
+              <img loading="lazy" decoding="async" src={`${IMG}/intro.webp`} alt="EWAC engineers reviewing a repair job on the shop floor" />
             </div>
             <h1 className="tk-heading" data-aos="fade-left">
               Turnkey <br />
@@ -160,7 +161,7 @@ export default function TurnkeySolutionPage() {
               </ul>
             </div>
             <div className="tk-why-img" data-aos="fade-left">
-              <img src={`${IMG}/why.webp`} alt="Technician grinding a steel section on site" />
+              <img loading="lazy" decoding="async" src={`${IMG}/why.webp`} alt="Technician grinding a steel section on site" />
             </div>
           </div>
         </div>
@@ -170,7 +171,7 @@ export default function TurnkeySolutionPage() {
         <div className="container">
           <div className="tk-team-stage">
             <div className="tk-team-img" data-aos="fade-right">
-              <img src={`${IMG}/team.webp`} alt="Technician working on a large component in an EWAC workshop" />
+              <img loading="lazy" decoding="async" src={`${IMG}/team.webp`} alt="Technician working on a large component in an EWAC workshop" />
             </div>
             <h2 className="tk-heading" data-aos="fade-left">
               Team details

@@ -82,6 +82,7 @@ export default async function PrivacyPolicyPage() {
   return (
     <>
       <InnerBanner
+        path="/privacy-policy"
         src={policy?.banner ?? "/assets/images/legal/privacy-banner.webp"}
         mobileSrc={policy?.banner ?? "/assets/images/legal/privacy-banner-mobile.webp"}
         alt="Privacy Policy"

@@ -18,7 +18,7 @@ export default function TurnkeyServices({ services }) {
       renderItem={(service) => (
         <div className="tk-what-slide">
           <div className="tk-what-card">
-            <img src={service.image} alt="" />
+            <img loading="lazy" decoding="async" src={service.image} alt="" />
             <h3>{service.title}</h3>
           </div>
         </div>
