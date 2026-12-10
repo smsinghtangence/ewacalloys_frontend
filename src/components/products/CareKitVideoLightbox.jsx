@@ -17,6 +17,7 @@ export default function CareKitVideoLightbox({ video }) {
     if (!open) return undefined;
 
     const previousOverflow = document.body.style.overflow;
+    const trigger = triggerRef.current; // the button that opened the video gets focus back on close
     const handleKeyDown = (event) => {
       if (event.key === "Escape") setOpen(false);
     };
@@ -28,7 +29,7 @@ export default function CareKitVideoLightbox({ video }) {
     return () => {
       document.body.style.overflow = previousOverflow;
       document.removeEventListener("keydown", handleKeyDown);
-      triggerRef.current?.focus();
+      trigger?.focus();
     };
   }, [open]);
 

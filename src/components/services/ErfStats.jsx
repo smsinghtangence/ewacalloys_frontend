@@ -6,7 +6,7 @@ function Stat({ icon, target, label, suffix = "+" }) {
   const { ref, display } = useCountUp(target);
   return (
     <div className="rw-stat erf-stat">
-      {icon && <img src={icon} alt="" />}
+      {icon && <img loading="lazy" decoding="async" src={icon} alt="" />}
       <strong>
         <span ref={ref}>{display}</span>
         {suffix}

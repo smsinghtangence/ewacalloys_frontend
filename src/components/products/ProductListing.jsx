@@ -13,8 +13,6 @@ function countBy(products, pick) {
   return counts;
 }
 
-// DUMMY CONTENT — shown on cards whose product has no description yet, so every card looks complete.
-const DUMMY_DESCRIPTION = "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.";
 
 /** One labelled filter dropdown; `options` are [value, label] pairs, "" = All. */
 function FilterSelect({ id, label, value, onChange, options }) {
@@ -294,7 +292,7 @@ export default function ProductListing({ category, products }) {
                 {results.map((product) => (
                   <article className="product-tile" key={product.id}>
                     <div className="product-tile-img">
-                      {product.image && <img src={product.image} alt={product.name} />}
+                      {product.image && <img loading="lazy" decoding="async" src={product.image} alt={product.name} />}
                       {product.bestSeller && <span className="product-tile-badge">Best Seller</span>}
                     </div>
                     <div className="product-tile-body">
@@ -304,7 +302,7 @@ export default function ProductListing({ category, products }) {
                         ))}
                       </div>
                       <h3>{product.name}</h3>
-                      <p>{product.description || DUMMY_DESCRIPTION}</p>
+                      {product.description && <p>{product.description}</p>}
                       <Link
                         href={`/products/${product.category}/${product.slug}`}
                         className={`product-tile-btn${product.bestSeller ? " is-red" : ""}`}

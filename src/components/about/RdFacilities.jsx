@@ -54,7 +54,7 @@ export default function RdFacilities({ facilities }) {
 
         <div className="rd-pane" role="tabpanel" id={`rd-${facility.id}`} aria-labelledby={`rd-${facility.id}-tab`} key={facility.id}>
           <div className="rd-pane-img">
-            <img src={facility.image} alt={facility.title} />
+            <img loading="lazy" decoding="async" src={facility.image} alt={facility.title} />
           </div>
           <div className="rd-pane-text">
             <h2>{facility.title}</h2>

@@ -46,6 +46,7 @@ export default function CompanyInfoPage() {
   return (
     <>
       <InnerBanner
+        path="/about-us/company-info"
         src="/assets/images/company-info/board-banner.webp"
         mobileSrc="/assets/images/company-info/board-banner-mobile.webp"
         alt="Board of Directors"

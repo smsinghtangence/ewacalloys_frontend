@@ -50,6 +50,7 @@ export default function RailwaysPage() {
   return (
     <>
       <InnerBanner
+        path="/our_services/railways"
         src="/assets/images/turnkey/services-banner.webp"
         mobileSrc="/assets/images/turnkey/services-banner-mobile.webp"
         alt="Services"
@@ -67,7 +68,7 @@ export default function RailwaysPage() {
         <div className="container">
           <div className="tk-intro-stage rw-intro-stage">
             <div className="tk-intro-img" data-aos="fade-right">
-              <img src={`${IMG}/intro.png`} alt="Welder reconditioning a rail track on site" />
+              <img loading="lazy" decoding="async" src={`${IMG}/intro.png`} alt="Welder reconditioning a rail track on site" />
             </div>
             <h1 className="tk-heading" data-aos="fade-left">
               Railways

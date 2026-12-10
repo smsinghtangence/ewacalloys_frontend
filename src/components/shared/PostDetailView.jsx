@@ -36,6 +36,7 @@ export default function PostDetailView({ post, section, related = [], showTopics
   return (
     <>
       <InnerBanner
+        path={post.slug ? `${section.href}/${post.slug}` : section.href}
         src={section.banner.src}
         mobileSrc={section.banner.mobileSrc}
         alt={section.label}
@@ -65,7 +66,7 @@ export default function PostDetailView({ post, section, related = [], showTopics
                 </div>
               </div>
               <div className="blog-article-hero">
-                <img src={post.image} alt={post.title} />
+                <img loading="lazy" decoding="async" src={post.image} alt={post.title} />
               </div>
             </header>
 

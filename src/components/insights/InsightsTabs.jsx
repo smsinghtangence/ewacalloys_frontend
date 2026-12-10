@@ -28,12 +28,13 @@ export default function InsightsTabs({ blogCards }) {
 
   // Homepage "View all News"/"View all Case Studies" links point at
   // /insights#news-pane and /insights#case-pane — open the matching tab.
+  const tabIds = TABS.map((tab) => tab.id).join(",");
   useEffect(() => {
     const hash = window.location.hash.replace("#", "");
-    if (TABS.some((tab) => tab.id === hash)) {
+    if (tabIds.split(",").includes(hash)) {
       setActiveTab(hash);
     }
-  }, [setActiveTab]);
+  }, [setActiveTab, tabIds]);
 
   return (
     <section className="insights-tabs-section">

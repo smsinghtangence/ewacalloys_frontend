@@ -1,7 +1,7 @@
 import { NextResponse } from 'next/server';
 import { getSecuritySettings } from '@/lib/securityHeaders';
 
-export async function middleware(request) {
+export async function proxy(request) {
   const response = NextResponse.next();
   const settings = await getSecuritySettings();
   const contentSecurityPolicy =

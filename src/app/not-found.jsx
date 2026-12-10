@@ -31,7 +31,7 @@ export default function NotFound() {
   return (
     <section className="nf-section">
       <div className="blog-decor-welder nf-welder" aria-hidden="true">
-        <img src="/assets/images/blogs/blog-decor-welder.svg" alt="" />
+        <img loading="lazy" decoding="async" src="/assets/images/blogs/blog-decor-welder.svg" alt="" />
       </div>
 
       <div className="container">
@@ -39,7 +39,7 @@ export default function NotFound() {
           <div className="nf-digits" role="img" aria-label="404">
             <span>4</span>
             <span className="nf-zero" aria-hidden="true">
-              <img src="/assets/images/about-gear1.svg" alt="" />
+              <img loading="lazy" decoding="async" src="/assets/images/about-gear1.svg" alt="" />
               {SPARKS.map((spark, index) => (
                 <i
                   key={index}

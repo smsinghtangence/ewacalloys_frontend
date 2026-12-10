@@ -45,6 +45,7 @@ export default async function IndustryPage({ params }) {
   return (
     <>
       <InnerBanner
+        path={`/our_industries/${industry.slug}`}
         src="/assets/images/industries/industries-banner.webp"
         mobileSrc="/assets/images/industries/industries-banner-mobile.webp"
         alt="Industries"
@@ -81,7 +82,7 @@ export default async function IndustryPage({ params }) {
             </div>
             {heroImage && (
               <div className="ind-intro-img" data-aos="fade-left">
-                <img src={heroImage} alt={industry.name} />
+                <img loading="lazy" decoding="async" src={heroImage} alt={industry.name} />
               </div>
             )}
           </div>

@@ -14,6 +14,7 @@ export default function GalleryPage() {
   return (
     <>
       <InnerBanner
+        path="/gallery"
         src="/assets/images/gallery/gallery-banner.webp"
         mobileSrc="/assets/images/gallery/gallery-banner-mobile.webp"
         alt="Gallery"

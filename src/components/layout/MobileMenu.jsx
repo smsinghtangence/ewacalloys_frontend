@@ -73,18 +73,18 @@ function MenuList({ nodes, level, onNavigate }) {
         const isOpen = openIndex === index;
         return (
           <li className={`has-submenu${isOpen ? " active" : ""}`} key={node.key ?? `${node.href ?? node.label}-${index}`}>
-            <a
-              href={node.href ?? "#"}
-              onClick={(event) => {
-                event.preventDefault();
-                setOpenIndex(isOpen ? null : index);
-              }}
+            {/* Opens / closes the submenu; it goes nowhere itself, so it is a button. */}
+            <button
+              type="button"
+              className="submenu-toggle"
+              aria-expanded={isOpen}
+              onClick={() => setOpenIndex(isOpen ? null : index)}
             >
               {node.label}
               <span className="arrow">
-                <img src="/assets/images/expand-arrow.webp" alt="" />
+                <img loading="lazy" decoding="async" src="/assets/images/expand-arrow.webp" alt="" />
               </span>
-            </a>
+            </button>
             <MenuList nodes={node.children} level={level + 1} onNavigate={onNavigate} />
           </li>
         );
@@ -108,7 +108,7 @@ export default function MobileMenu({
     <div className={`mobile-menu${open ? " active" : ""}`} id="mobileMenu">
       <div className="menu-header">
         <h2>
-          <img src="/assets/images/logo-m.svg" alt="EWAC" className="why-logo-inline" />
+          <img loading="lazy" decoding="async" src="/assets/images/logo-m.svg" alt="EWAC" className="why-logo-inline" />
         </h2>
         <button className="close-menu" id="closeMenu" type="button" onClick={onClose}>
           ×

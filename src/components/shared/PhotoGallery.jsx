@@ -100,7 +100,7 @@ export function Lightbox({ images, alt, startIndex, onClose }) {
           onSelect={(index) => setCurrent(index)}
           renderItem={(image, index) => (
             <div className="photo-lightbox-slide" onClick={(event) => event.target === event.currentTarget && onClose()}>
-              <img src={image} alt={`${alt} ${index + 1}`} />
+              <img loading="lazy" decoding="async" src={image} alt={`${alt} ${index + 1}`} />
             </div>
           )}
         />

@@ -19,6 +19,7 @@ export default async function TermsPage() {
   return (
     <>
       <InnerBanner
+        path="/terms-conditions"
         src="/assets/images/legal/terms-banner.webp"
         mobileSrc="/assets/images/legal/terms-banner-mobile.webp"
         alt="Terms and Conditions"

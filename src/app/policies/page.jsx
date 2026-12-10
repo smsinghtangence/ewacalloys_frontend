@@ -15,6 +15,7 @@ export default function PoliciesPage() {
   return (
     <>
       <InnerBanner
+        path="/policies"
         src="/assets/images/policies/policies-banner.webp"
         mobileSrc="/assets/images/policies/policies-banner-mobile.webp"
         alt="Policies and Certifications"

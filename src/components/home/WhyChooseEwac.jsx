@@ -100,14 +100,14 @@ export default function WhyChooseEwac() {
   return (
     <section className="why-section">
       <div className="why-gears" aria-hidden="true">
-        <img src="/assets/images/about-gear1.svg" className="gear1" alt="img" />
-        <img src="/assets/images/about-gear2.svg" className="gear2" alt="img" />
-        <img src="/assets/images/about-gear2.svg" className="gear3" alt="img" />
+        <img loading="lazy" decoding="async" src="/assets/images/about-gear1.svg" className="gear1" alt="img" />
+        <img loading="lazy" decoding="async" src="/assets/images/about-gear2.svg" className="gear2" alt="img" />
+        <img loading="lazy" decoding="async" src="/assets/images/about-gear2.svg" className="gear3" alt="img" />
       </div>
 
       <div className="container">
         <h2 className="why-heading">
-          Why Choose <img src="/assets/images/logo-m.svg" alt="EWAC" className="why-logo-inline" />
+          Why Choose <img loading="lazy" decoding="async" src="/assets/images/logo-m.svg" alt="EWAC" className="why-logo-inline" />
         </h2>
         <p className="why-sub">
           For over 64+ years, EWAC has been a trusted partner to industries operating in the
@@ -149,7 +149,7 @@ export default function WhyChooseEwac() {
           <div className="why-tab-content">
             {TABS.filter((tab) => tab.id === activeTab).map((tab) => (
               <div className="why-pane active" id={`why-${tab.id}`} key={tab.id}>
-                <img src={tab.image} alt={tab.alt} />
+                <img loading="lazy" decoding="async" src={tab.image} alt={tab.alt} />
                 <div className="why-pane-overlay">{tab.caption && <p>{tab.caption}</p>}</div>
               </div>
             ))}

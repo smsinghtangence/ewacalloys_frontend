@@ -64,6 +64,7 @@ export default function LifeAtEwacPage() {
   return (
     <>
       <InnerBanner
+        path="/life-at-ewac"
         src="/assets/images/life/life-banner.jpg"
         mobileSrc="/assets/images/life/life-banner-mobile.webp"
         alt="Life at EWAC"
@@ -80,7 +81,7 @@ export default function LifeAtEwacPage() {
         <GearBackdrop className="life-gear" />
         <div className="container">
           <h1 data-aos="fade-up">
-            Life at <img src="/assets/images/about/ewac.webp" alt="EWAC" />
+            Life at <img loading="lazy" decoding="async" src="/assets/images/about/ewac.webp" alt="EWAC" />
           </h1>
           <p data-aos="fade-up" data-aos-delay="100">
             A world of enriched living to build a wholesome life. We believe the focus should be overall and not on
@@ -102,7 +103,7 @@ export default function LifeAtEwacPage() {
               <div className="col-lg-4 col-md-6" key={benefit.title} data-aos="fade-up" data-aos-delay={index * 100}>
                 <article className="life-benefit-card" tabIndex={0}>
                   <div className="life-benefit-media">
-                    <img src={benefit.image} alt="" />
+                    <img loading="lazy" decoding="async" src={benefit.image} alt="" />
                     {/* Title and text share one bottom-anchored box, so the title always sits above the text. */}
                     <div className="life-benefit-body">
                       <h3>{benefit.title}</h3>
@@ -180,7 +181,7 @@ export default function LifeAtEwacPage() {
               </p>
             </div>
             <div className="life-feature-img">
-              <img src="/assets/images/life/career-4.jpg" alt="Associates in a collaborative office space" />
+              <img loading="lazy" decoding="async" src="/assets/images/life/career-4.jpg" alt="Associates in a collaborative office space" />
             </div>
           </div>
 
@@ -199,7 +200,7 @@ export default function LifeAtEwacPage() {
               </p>
             </div>
             <div className="life-feature-img">
-              <img src="/assets/images/life/career-5.jpg" alt="Typing on a laptop" />
+              <img loading="lazy" decoding="async" src="/assets/images/life/career-5.jpg" alt="Typing on a laptop" />
             </div>
           </div>
 
@@ -221,7 +222,7 @@ export default function LifeAtEwacPage() {
               </ol>
             </div>
             <div className="life-feature-img">
-              <img src="/assets/images/life/career-6.jpg" alt="A team at a training session" />
+              <img loading="lazy" decoding="async" src="/assets/images/life/career-6.jpg" alt="A team at a training session" />
             </div>
           </div>
         </div>

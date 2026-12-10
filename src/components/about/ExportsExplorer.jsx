@@ -51,7 +51,7 @@ export default function ExportsExplorer() {
               onClick={() => setOpenAlbum(album)}
               aria-label={`${album.country}: ${album.title}`}
             >
-              <img src={album.images[0]} alt="" />
+              <img loading="lazy" decoding="async" src={album.images[0]} alt="" />
               <span className="exports-album-country">{album.country}</span>
               <span className="exports-album-hover">
                 <strong>{album.country}</strong>
@@ -87,7 +87,7 @@ export default function ExportsExplorer() {
               activeDotClassName="is-active"
               renderItem={(src) => (
                 <div className="exports-modal-photo">
-                  <img src={src} alt={openAlbum.title} />
+                  <img loading="lazy" decoding="async" src={src} alt={openAlbum.title} />
                 </div>
               )}
             />

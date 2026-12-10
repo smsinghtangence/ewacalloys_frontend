@@ -32,7 +32,7 @@ function MarqueeRow({
     <div className="marquee-track" style={{ animationDuration: `${durationSeconds}s` }}>
       {[...logos, ...logos].map((logo, index) => (
         <div className="logo-slide" key={`${logo.src}-${index}`}>
-          <img src={logo.src} alt={logo.alt} />
+          <img loading="lazy" decoding="async" src={logo.src} alt={logo.alt} />
         </div>
       ))}
     </div>

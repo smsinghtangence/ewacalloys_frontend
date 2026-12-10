@@ -61,6 +61,38 @@ function mediaPath(media) {
  * When there is no Strapi entry for the path (or Strapi is down), the fallback is used.
  */
 export async function getPageMeta(path, fallback) {
-  const [entry] = await fetchStrapi(`/api/page-template-seos?filters[path][$eq]=${path}&populate=*`);
+  const [entry] = await fetchStrapi(`/api/page-seos?filters[path][$eq]=${encodeURIComponent(path)}&populate=*`);
   return toMetadata({ meta: entry?.MetaSection, image: mediaPath(entry?.OgImage), fallback, path });
+}
+
+// Paths to look up for a page's banner, most specific first: the page itself, then "*" for each trailing
+// URL part, e.g. /products/a/b -> /products/a/b, /products/a/*, /products/*/*.
+function bannerPaths(path) {
+  const parts = path.split("/").filter(Boolean);
+  const paths = [path];
+  for (let keep = parts.length - 1; keep >= 1; keep -= 1) {
+    paths.push(`/${[...parts.slice(0, keep), ...Array(parts.length - keep).fill("*")].join("/")}`);
+  }
+  return paths;
+}
+
+/**
+ * Top banner of a page from Strapi → Page SEO → "Banner (desktop)" / "Banner (mobile)".
+ * Returns { src, mobileSrc, alt } or null when no entry for the path has a banner (the page then
+ * shows the banner written in its file). The mobile banner falls back to the desktop one.
+ */
+export async function getPageBanner(path) {
+  if (!path) return null;
+  const paths = bannerPaths(path);
+  const query = paths.map((item, index) => `filters[path][$in][${index}]=${encodeURIComponent(item)}`).join("&");
+  const entries = await fetchStrapi(`/api/page-seos?${query}&populate[0]=Banner&populate[1]=BannerMobile`);
+  for (const item of paths) {
+    const entry = entries.find((candidate) => candidate.path === item);
+    const src = mediaPath(entry?.Banner);
+    const mobileSrc = mediaPath(entry?.BannerMobile);
+    if (src || mobileSrc) {
+      return { src: src || mobileSrc, mobileSrc: mobileSrc || src, alt: entry.Banner?.alternativeText || "" };
+    }
+  }
+  return null;
 }

@@ -126,6 +126,7 @@ export default async function CareerJobsPage({ searchParams }) {
   return (
     <>
       <InnerBanner
+        path="/careers/jobs"
         src="/assets/images/life/life-banner.webp"
         mobileSrc="/assets/images/life/life-banner-mobile.webp"
         alt="EWAC colleagues at work"

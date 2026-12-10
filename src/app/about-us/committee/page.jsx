@@ -45,6 +45,7 @@ export default function CommitteePage() {
   return (
     <>
       <InnerBanner
+        path="/about-us/committee"
         src="/assets/images/company-info/board-banner.webp"
         mobileSrc="/assets/images/company-info/board-banner-mobile.webp"
         alt="Committee"

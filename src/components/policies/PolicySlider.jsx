@@ -22,7 +22,7 @@ const IMAGES = {
 function PolicyCard({ policy, tone, onOpen }) {
   const inner = (
     <>
-      <img className="policy-card-img" src={IMAGES[policy.slug] ?? "/assets/images/about/about-ewac-building.webp"} alt="" />
+      <img loading="lazy" decoding="async" className="policy-card-img" src={IMAGES[policy.slug] ?? "/assets/images/about/about-ewac-building.webp"} alt="" />
       <span className="policy-card-title">{policy.title}</span>
       <span className="policy-card-hover">
         <strong>{policy.title}</strong>

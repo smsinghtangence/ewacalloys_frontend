@@ -66,7 +66,7 @@ export default function AboutHistorySlider() {
             </div>
             <div className="about-history-photo-wrap">
               <div className="about-history-photo">
-                <img src={slide.image} alt={slide.alt} />
+                <img loading="lazy" decoding="async" src={slide.image} alt={slide.alt} />
               </div>
             </div>
           </div>

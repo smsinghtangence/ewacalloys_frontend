@@ -21,7 +21,7 @@ export default function FacilityPlantSlider() {
         activeDotClassName="is-active"
         renderItem={(slide) => (
           <div className="fac-plant-img">
-            <img src={slide.src} alt={slide.alt} />
+            <img loading="lazy" decoding="async" src={slide.src} alt={slide.alt} />
           </div>
         )}
       />

@@ -134,6 +134,7 @@ export default function ErfPage() {
   return (
     <>
       <InnerBanner
+        path="/our_services/ewac-reclamation-facility-erf"
         src="/assets/images/turnkey/services-banner.webp"
         mobileSrc="/assets/images/turnkey/services-banner-mobile.webp"
         alt="Services"
@@ -154,7 +155,7 @@ export default function ErfPage() {
         <div className="container">
           <div className="tk-intro-stage erf-intro-stage">
             <div className="tk-intro-img" data-aos="fade-right">
-              <img src="/assets/images/facilities/reclamation-facility.png" alt="EWAC Reclamation Facility" />
+              <img loading="lazy" decoding="async" src="/assets/images/facilities/reclamation-facility.png" alt="EWAC Reclamation Facility" />
             </div>
             <h1 className="tk-heading" data-aos="fade-left">
               EWAC Reclamation <br />

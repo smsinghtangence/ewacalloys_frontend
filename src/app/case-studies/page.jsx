@@ -16,6 +16,7 @@ export default function CaseStudiesPage() {
   return (
     <>
       <InnerBanner
+        path="/case-studies"
         src="/assets/images/blogs/case-studies-banner.webp"
         mobileSrc="/assets/images/blogs/case-studies-banner-mobile.webp"
         alt="Case Studies"

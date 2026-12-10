@@ -10,7 +10,7 @@ export default function ConsultCta({
       {gearDecoration && <GearBackdrop />}
       {welderDecoration && (
         <div className="blog-decor-welder" aria-hidden="true">
-          <img src="/assets/images/Welding_Animation.gif" alt="" />
+          <img loading="lazy" decoding="async" src="/assets/images/Welding_Animation.gif" alt="" />
         </div>
       )}
       <div className="container">

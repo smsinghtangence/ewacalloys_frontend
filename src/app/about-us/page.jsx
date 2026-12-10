@@ -25,6 +25,7 @@ export default function AboutPage() {
   return (
     <>
       <InnerBanner
+        path="/about-us"
         src="/assets/images/about/about-banner.webp"
         mobileSrc="/assets/images/about/about-banner-mobile.webp"
         alt="About Us — Leader in Maintenance Repair Welding since 1962"
@@ -49,7 +50,7 @@ export default function AboutPage() {
             <div className="row">
               <div className="col-lg-6 col-sm-6">
                 <div className="about-feature-img" data-aos="fade-right">
-                  <img src="/assets/images/about/about-ewac-building.webp" alt="EWAC Alloys Limited facility" />
+                  <img loading="lazy" decoding="async" src="/assets/images/about/about-ewac-building.webp" alt="EWAC Alloys Limited facility" />
                 </div>
               </div>
               <div className="col-lg-6">
@@ -96,7 +97,7 @@ export default function AboutPage() {
               // fixed-width 220px slide wrapper — pin the same width here directly
               // since there's no slide wrapper without Slick's JS.
               <div className="about-pill" key={pill.label} style={{ width: 220 }}>
-                <img src={pill.icon} alt="" />
+                <img loading="lazy" decoding="async" src={pill.icon} alt="" />
                 <span>{pill.label}</span>
               </div>
             ))}
@@ -109,7 +110,7 @@ export default function AboutPage() {
           <div className="about-mv-stage">
             <div className="about-mv-col is-mission" data-aos="fade-right">
               <div className="about-mv-img">
-                <img src="/assets/images/about/mission-photo.webp" alt="Our Mission" />
+                <img loading="lazy" decoding="async" src="/assets/images/about/mission-photo.webp" alt="Our Mission" />
               </div>
               <h3>Our Mission</h3>
               <div className="about-mv-underline" />
@@ -122,7 +123,7 @@ export default function AboutPage() {
             <div className="about-mv-divider" />
             <div className="about-mv-col is-vision" data-aos="fade-left">
               <div className="about-mv-img">
-                <img src="/assets/images/about/vision-photo.webp" alt="Our Vision" />
+                <img loading="lazy" decoding="async" src="/assets/images/about/vision-photo.webp" alt="Our Vision" />
               </div>
               <h3>Our Vision</h3>
               <div className="about-mv-underline" />
@@ -139,7 +140,7 @@ export default function AboutPage() {
         <div className="container">
           <div className="about-feature-stage is-strengths">
             <div className="about-feature-img" data-aos="fade-right">
-              <img src="/assets/images/about/strengths-photo.webp" alt="Our Strengths" />
+              <img loading="lazy" decoding="async" src="/assets/images/about/strengths-photo.webp" alt="Our Strengths" />
             </div>
             <h2 className="about-feature-heading" data-aos="fade-left">
               Our Strengths
@@ -161,7 +162,7 @@ export default function AboutPage() {
         <div className="container">
           <div className="about-feature-stage is-achievements">
             <div className="about-feature-img" data-aos="fade-left">
-              <img src="/assets/images/about/achievements-photo.webp" alt="Our Achievement" />
+              <img loading="lazy" decoding="async" src="/assets/images/about/achievements-photo.webp" alt="Our Achievement" />
             </div>
             <h2 className="about-feature-heading" data-aos="fade-right">
               Our Achievement

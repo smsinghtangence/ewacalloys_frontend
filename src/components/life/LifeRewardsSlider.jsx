@@ -21,7 +21,7 @@ export default function LifeRewardsSlider() {
         activeDotClassName="is-active"
         renderItem={(slide) => (
           <div className="life-rewards-photo">
-            <img src={slide.src} alt={slide.alt} />
+            <img loading="lazy" decoding="async" src={slide.src} alt={slide.alt} />
           </div>
         )}
       />

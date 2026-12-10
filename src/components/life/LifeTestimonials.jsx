@@ -77,7 +77,7 @@ export default function LifeTestimonials() {
 
         <article className="life-quote-card" key={person.name}>
           <div className="life-quote-person">
-            <img src={person.photo} alt={person.name} />
+            <img loading="lazy" decoding="async" src={person.photo} alt={person.name} />
             <strong>{person.name}</strong>
             <small>{person.role}</small>
             {person.years && (
